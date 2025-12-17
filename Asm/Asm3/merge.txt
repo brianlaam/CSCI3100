@@ -1,0 +1,30 @@
+Branch 1: 1st commit
+File1:  I       
+File2:   
+File3:  l    
+
+Branch 1: 2nd commit:
+Nothing is changed
+
+Branch 2 commit:
+File1:  I__d_
+File2:     i 
+File3:     n 
+
+Branch 3 commit:
+File1:  Io_d_
+File2:  _v_i_
+File3:  _e_n_
+
+Branch 4 commit:
+File1:  Io_dg
+File2:  _v_i!
+File3:  _e_n_
+
+Branch 5 commit:
+File1:  Io_dg
+File2:  _vci!
+File3:  _eon_
+
+Result of cat file1.txt file2.txt file3.txt:     
+Io_dg_vci!_eon_%
